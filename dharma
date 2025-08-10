@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yu Lab - Institute of Atomic and Molecular Sciences</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #001f3f;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #001f3f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      max-height: 60px;
+    }
+    nav {
+      background-color: #003366;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #001f3f;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+    footer {
+      background-color: #001f3f;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="IAMS-logo.png" alt="IAMS Logo" />
+    <h1>Yu Lab - Institute of Atomic and Molecular Sciences</h1>
+    <h2>Tsyr-Yan Yu (余慈顏)</h2>
+    <p>Latest update: August 10, 2025</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Bilingual introduction of the lab will go here. English and Chinese text can be switched using a JavaScript toggle if desired.</p>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <p>Research descriptions in both English and Chinese.</p>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <ul>
+      <li>Publication list here...</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>ORCID: <a href="https://orcid.org/0000-0000-0000-0000" target="_blank">0000-0000-0000-0000</a></p>
+    <iframe src="GOOGLE_FORM_CONTACT_URL" width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Tsyr-Yan Yu (余慈顏) - Institute of Atomic and Molecular Sciences</p>
+  </footer>
+</body>
+</html>
